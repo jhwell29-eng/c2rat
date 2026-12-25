@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: devicesync-relay
+    runtime: python
+    plan: free
+    startCommand: python server.py
+    envVars:
+      - key: C2_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.12.0"
